@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0e1a;
+  --bg-card: rgba(17, 24, 39, 0.7);
+  --text: #e6e9f7;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  background: radial-gradient(1200px 800px at 80% -10%, rgba(63,93,255,0.25), transparent 50%),
+              radial-gradient(800px 600px at 10% 0%, rgba(20,184,166,0.18), transparent 50%),
+              var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+.container-max {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.card {
+  @apply rounded-2xl border border-white/10 bg-[var(--bg-card)] backdrop-blur-xl shadow-glow;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-brand-500 to-teal-400 px-6 py-3 text-white font-semibold shadow-glow hover:opacity-95 transition;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-white/10 px-6 py-3 text-white hover:bg-white/20 transition;
+}
+
+.section-title {
+  @apply text-3xl md:text-5xl font-extrabold tracking-tight;
+}
+
+.section-subtitle {
+  @apply text-white/70 text-lg;
+}
